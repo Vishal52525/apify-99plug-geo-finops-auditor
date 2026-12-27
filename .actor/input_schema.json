@@ -1,0 +1,30 @@
+{
+  "title": "99plug AI GEO & SaaS FinOps Auditor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "urls": {
+      "title": "Website URLs to Audit",
+      "type": "array",
+      "description": "List of domain or website URLs to scan for AI crawler access, GEO visibility, security headers, and SaaS spend.",
+      "editor": "stringList",
+      "prefill": [
+        "https://99plug.com",
+        "https://stripe.com"
+      ],
+      "minItems": 1,
+      "maxItems": 100
+    },
+    "concurrency": {
+      "title": "Max Concurrent Audits",
+      "type": "integer",
+      "description": "Number of websites to audit in parallel (1-5).",
+      "default": 3,
+      "minimum": 1,
+      "maximum": 5
+    }
+  },
+  "required": [
+    "urls"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "actorSpecification": 1,
+  "name": "99plug-ai-geo-finops-auditor",
+  "title": "99plug AI Citation (GEO), Technical SEO & SaaS FinOps Auditor",
+  "description": "Audit any website URL for 12 AI crawlers (GPTBot, ClaudeBot, PerplexityBot), /llms.txt, Schema.org depth, edge security headers, TTFB speed, and replaceable paid SaaS burn with open-source alternatives.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "meta": {
+    "templateId": "js-start"
+  },
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile"
+}

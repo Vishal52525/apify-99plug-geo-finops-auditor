@@ -1,0 +1,13 @@
+{
+  "name": "apify-99plug-geo-finops-auditor",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Apify Pay-Per-Event Actor powered by 99plug.com AI GEO & SaaS FinOps Engine",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js"
+  },
+  "dependencies": {
+    "apify": "^3.2.6"
+  }
+}

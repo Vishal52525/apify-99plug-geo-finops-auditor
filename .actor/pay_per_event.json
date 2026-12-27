@@ -1,0 +1,7 @@
+{
+  "audit-completed": {
+    "eventTitle": "Website AI GEO & SaaS FinOps Audit Completed",
+    "eventDescription": "Charged once per successfully audited domain returning full 0-100 scores, 12-bot crawler checks, security headers, and SaaS savings estimate.",
+    "eventPriceUsd": 0.05
+  }
+}
