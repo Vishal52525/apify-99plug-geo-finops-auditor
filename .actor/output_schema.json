@@ -1,0 +1,12 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "99plug GEO & SaaS FinOps Audit Output",
+  "description": "Structured AI crawler visibility, llms.txt, JSON-LD schema, security headers, and SaaS FinOps audit records per URL.",
+  "properties": {
+    "overview": {
+      "type": "string",
+      "title": "Audit Dataset (JSON)",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}
